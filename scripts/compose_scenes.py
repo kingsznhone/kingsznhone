@@ -169,18 +169,19 @@ def safehouse_effects(mode: str) -> str:
                 + "</rect>"
             )
 
-    # Skyscraper spire aviation warning beacons (calibrated to v2 skyscraper forest)
+    # Flat-roof corner & mast aviation warning beacons (calibrated to Willis-style boxy monoliths)
     beacon_op = "0.08;0.95;0.12;0.08" if night else "0.05;0.65;0.10;0.05"
     spires = [
-        (231, 41, 14),
-        (408, 86, 11),
-        (462, 69, 12),
-        (640, 10, 15),
-        (752, 86, 11),
-        (911, 89, 13),
-        (1144, 61, 14),
-        (1224, 134, 10),
-        (1446, 68, 13),
+        (230, 29, 13),
+        (269, 44, 11),
+        (473, 50, 14),
+        (647, 89, 12),
+        (701, 102, 11),
+        (875, 42, 14),
+        (929, 59, 13),
+        (1151, 86, 12),
+        (1304, 64, 12),
+        (1368, 56, 13),
     ]
     for i, (bx, by, br) in enumerate(spires):
         dur = round(2.2 + (i % 4) * 0.42, 2)
@@ -194,15 +195,15 @@ def safehouse_effects(mode: str) -> str:
             + "</rect>"
         )
 
-    # Subtle electric neon strip shimmer/glitch across the skyscraper facades
+    # Subtle electric pulse along the straight vertical neon corner strips
     neon_strips = [
-        (257, 124, 6, 48, "#2df5ff", 4.8, 0.4),
-        (619, 86, 6, 38, "#ff4fd8", 5.3, 1.7),
-        (745, 198, 5, 62, "#2df5ff", 4.1, 2.3),
-        (931, 434, 6, 40, "#ff4fd8", 3.9, 0.9),
-        (1269, 362, 6, 106, "#2df5ff", 5.6, 3.1),
-        (1325, 314, 6, 40, "#ff4fd8", 4.5, 1.2),
-        (1473, 224, 5, 48, "#ff4fd8", 3.7, 2.6),
+        (225, 105, 5, 325, "#2df5ff", 4.8, 0.4),
+        (398, 192, 5, 220, "#ff4fd8", 5.2, 1.7),
+        (488, 112, 5, 295, "#ffb347", 4.6, 2.3),
+        (654, 265, 5, 145, "#ff4fd8", 3.9, 0.9),
+        (904, 175, 5, 275, "#2df5ff", 5.5, 3.1),
+        (1174, 150, 5, 300, "#2df5ff", 4.4, 1.2),
+        (1243, 382, 5, 180, "#ff4fd8", 4.1, 2.6),
     ]
     strip_peak = "0.42" if night else "0.28"
     for nx, ny, nw, nh, col, dur, bg in neon_strips:
