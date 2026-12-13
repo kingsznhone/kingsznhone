@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="984" height="74" viewBox="0 0 984 74" role="img" xml:lang="en">
+<title>ZNH · Night City High-Altitude Safehouse</title>
+<defs>
+  <pattern id="hdr-scan-night" width="4" height="4" patternUnits="userSpaceOnUse">
+    <rect width="4" height="1" fill="#2df5ff" opacity="0.04"/>
+  </pattern>
+  <clipPath id="type-clip-night">
+    <rect x="268" y="0" width="664" height="70" class="type-mask"/>
+  </clipPath>
+</defs>
+<style>
+  text { font-family: Consolas, "Cascadia Code", "Liberation Mono", Menlo, monospace; font-weight: 700; }
+  @keyframes typing {
+    0%, 52% { width: 620px; }
+    64%, 69% { width: 0px; }
+    88%, 100% { width: 620px; }
+  }
+  @keyframes blink {
+    0%, 49% { opacity: 1; }
+    50%, 100% { opacity: 0; }
+  }
+  .type-mask { animation: typing 10.5s steps(54, end) infinite; }
+  .cursor { animation: blink 0.9s steps(1, end) infinite; }
+  @media (prefers-reduced-motion: reduce) {
+    .type-mask { animation: none; width: 620px; }
+    .cursor { animation: none; opacity: 1; }
+  }
+</style>
+<rect width="984" height="74" fill="#080d1d"/>
+<rect width="984" height="70" fill="url(#hdr-scan-night)"/>
+<rect y="0" width="984" height="2" fill="#19355c"/>
+<rect y="70" width="984" height="4" fill="#2df5ff"/>
+<rect x="0" y="70" width="180" height="4" fill="#ff4fd8"/>
+<g transform="translate(22 13) scale(2)"><rect x="0" y="0" width="24" height="24" fill="#0a1329" stroke="#19355c" stroke-width="1"/><path fill="#17325c" d="M6 1h2v1h-2zM16 1h2v1h-2zM4 2h2v1h-2zM18 2h2v1h-2zM3 3h1v1h-1zM20 3h1v1h-1zM2 4h1v1h-1zM21 4h1v1h-1zM2 5h1v1h-1zM21 5h1v1h-1zM1 6h1v1h-1zM22 6h1v1h-1zM1 7h1v1h-1zM22 7h1v1h-1zM1 8h1v1h-1zM22 8h1v1h-1zM1 9h1v1h-1zM9 9h1v1h-1zM14 9h1v1h-1zM22 9h1v1h-1zM1 10h1v1h-1zM22 10h1v1h-1zM1 11h1v1h-1zM22 11h1v1h-1zM1 12h1v1h-1zM22 12h1v1h-1zM1 13h1v1h-1zM22 13h1v1h-1zM1 14h1v1h-1zM22 14h1v1h-1zM2 15h1v1h-1zM21 15h1v1h-1zM2 16h1v1h-1zM21 16h1v1h-1zM2 17h1v1h-1zM21 17h1v1h-1zM3 18h1v1h-1zM20 18h1v1h-1zM3 19h1v1h-1zM20 19h1v1h-1zM4 20h1v1h-1zM19 20h1v1h-1zM4 21h1v1h-1zM19 21h1v1h-1zM4 22h1v1h-1zM19 22h1v1h-1z"/><path fill="#2df5ff" d="M8 1h2v1h-2zM6 2h2v1h-2zM4 3h1v1h-1zM3 4h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1zM2 7h1v1h-1zM2 8h1v1h-1zM2 9h1v1h-1zM2 10h1v1h-1zM2 11h1v1h-1zM2 12h1v1h-1zM2 13h1v1h-1zM2 14h1v1h-1zM3 15h1v1h-1zM3 16h1v1h-1zM3 17h1v1h-1zM4 18h1v1h-1zM4 19h1v1h-1zM5 20h1v1h-1zM5 21h1v1h-1zM5 22h1v1h-1z"/><path fill="#ff4fd8" d="M14 1h2v1h-2zM16 2h2v1h-2zM19 3h1v1h-1zM20 4h1v1h-1zM20 5h1v1h-1zM21 6h1v1h-1zM21 7h1v1h-1zM21 8h1v1h-1zM21 9h1v1h-1zM21 10h1v1h-1zM21 11h1v1h-1zM21 12h1v1h-1zM21 13h1v1h-1zM21 14h1v1h-1zM20 15h1v1h-1zM20 16h1v1h-1zM20 17h1v1h-1zM19 18h1v1h-1zM19 19h1v1h-1zM18 20h1v1h-1zM18 21h1v1h-1zM18 22h1v1h-1z"/><path fill="#141a2b" d="M10 1h4v1h-4zM8 2h8v1h-8zM5 3h14v1h-14zM4 4h2v1h-2zM7 4h10v1h-10zM18 4h2v1h-2zM4 5h2v1h-2zM18 5h2v1h-2zM3 6h2v1h-2zM19 6h2v1h-2zM3 7h1v1h-1zM20 7h1v1h-1zM3 8h1v1h-1zM20 8h1v1h-1zM3 9h1v1h-1zM20 9h1v1h-1zM3 10h1v1h-1zM20 10h1v1h-1zM3 11h1v1h-1zM20 11h1v1h-1zM3 12h2v1h-2zM19 12h2v1h-2zM3 13h2v1h-2zM19 13h2v1h-2zM3 14h2v1h-2zM19 14h2v1h-2zM4 15h1v1h-1zM19 15h1v1h-1zM4 16h2v1h-2zM18 16h2v1h-2zM4 17h2v1h-2zM18 17h2v1h-2zM5 18h2v1h-2zM17 18h2v1h-2zM5 19h3v1h-3zM16 19h3v1h-3zM6 20h3v1h-3zM15 20h3v1h-3zM6 21h4v1h-4zM14 21h4v1h-4zM6 22h12v1h-12z"/><path fill="#24304d" d="M6 4h1v1h-1zM17 4h1v1h-1z"/><path fill="#050811" d="M6 5h12v1h-12zM5 6h14v1h-14zM4 7h3v1h-3zM17 7h3v1h-3zM4 8h2v1h-2zM18 8h2v1h-2zM4 9h2v1h-2zM18 9h2v1h-2zM4 10h2v1h-2zM18 10h2v1h-2zM4 11h2v1h-2zM18 11h2v1h-2zM5 12h1v1h-1zM18 12h1v1h-1zM5 13h1v1h-1zM18 13h1v1h-1zM5 14h1v1h-1zM18 14h1v1h-1zM5 15h1v1h-1zM18 15h1v1h-1zM6 16h1v1h-1zM17 16h1v1h-1z"/><path fill="#d6c2b4" d="M7 8h10v1h-10zM6 9h2v1h-2zM11 9h2v1h-2zM16 9h2v1h-2zM7 10h3v1h-3zM14 10h3v1h-3z"/><path fill="#a89286" d="M7 7h10v1h-10zM6 8h1v1h-1zM17 8h1v1h-1zM6 10h1v1h-1zM17 10h1v1h-1z"/><path fill="#0a0f1e" d="M8 9h1v1h-1zM10 9h1v1h-1zM13 9h1v1h-1zM15 9h1v1h-1z"/><path fill="#3a547a" d="M10 10h4v1h-4zM6 11h3v1h-3zM15 11h3v1h-3zM6 12h1v1h-1zM17 12h1v1h-1zM10 14h1v1h-1zM13 14h1v1h-1zM11 15h2v1h-2zM6 17h1v1h-1zM17 17h1v1h-1zM7 18h1v1h-1zM16 18h1v1h-1zM8 19h1v1h-1zM15 19h1v1h-1zM9 20h1v1h-1zM14 20h1v1h-1zM10 21h4v1h-4z"/><path fill="#0b101d" d="M9 11h6v1h-6zM7 12h10v1h-10zM6 13h12v1h-12zM6 14h4v1h-4zM11 14h2v1h-2zM14 14h4v1h-4zM6 15h5v1h-5zM13 15h5v1h-5zM7 16h10v1h-10zM7 17h10v1h-10zM8 18h8v1h-8zM9 19h6v1h-6zM10 20h4v1h-4z"/><rect x="9" y="9" width="1" height="1" fill="#7ef8ff"><animate attributeName="opacity" values="0.7;1;0.7" dur="3.2s" repeatCount="indefinite"/></rect><rect x="14" y="9" width="1" height="1" fill="#7ef8ff"><animate attributeName="opacity" values="0.7;1;0.7" dur="3.2s" repeatCount="indefinite"/></rect><rect x="0" y="0" width="24" height="24" fill="none" stroke="#2df5ff" stroke-width="0.6" opacity="0.6"/></g>
+<text x="88" y="48" font-size="34" letter-spacing="4" fill="#edfaff">ZNH</text>
+<rect x="180" y="21" width="6" height="6" fill="#2df5ff">
+  <animate attributeName="opacity" values="1;1;0.25;1" dur="2.6s" repeatCount="indefinite"/>
+</rect>
+<text x="192" y="28" font-size="11" letter-spacing="1.5" fill="#5c7ca8">ONLINE</text>
+<text x="180" y="49" font-size="11" letter-spacing="1.2" fill="#ff4fd8">SEC-09</text>
+<rect x="248" y="18" width="2" height="36" fill="#19355c"/>
+<g clip-path="url(#type-clip-night)">
+  <text x="270" y="45" font-size="20" fill="#b8dfff"><tspan fill="#2df5ff">root@znh</tspan><tspan fill="#5c7ca8">:</tspan><tspan fill="#ff4fd8">~</tspan><tspan fill="#5c7ca8">$ </tspan>./watch_rain --sector=megacity</text>
+</g>
+<rect x="795" y="27" width="11" height="22" fill="#2df5ff" class="cursor"/>
+</svg>

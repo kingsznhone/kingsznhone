@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="56" viewBox="0 0 600 56" role="img" xml:lang="en">
+<title>02 // BLOG (blog.zangai.family)</title>
+<defs>
+  <pattern id="dock-scan-blog-day" width="4" height="4" patternUnits="userSpaceOnUse">
+    <rect width="4" height="1" fill="#7b3bb8" opacity="0.035"/>
+  </pattern>
+</defs>
+<style>
+  text { font-family: Consolas, "Cascadia Code", "Liberation Mono", Menlo, monospace; font-weight: 700; }
+</style>
+<rect width="600" height="56" fill="#f5ebff"/>
+<rect width="600" height="56" fill="url(#dock-scan-blog-day)"/>
+<rect y="53" width="600" height="3" fill="#00a8c6"/>
+<rect x="0" y="12" width="2" height="32" fill="#c6a6eb"/>
+<rect x="14" y="10" width="572" height="34" fill="#efe0ff" stroke="#c6a6eb" stroke-width="1.5"/>
+<rect x="14" y="10" width="5" height="34" fill="#00a8c6"/>
+<rect x="30" y="24" width="6" height="6" fill="#00a8c6">
+  <animate attributeName="opacity" values="1;0.3;1" dur="3.0s" repeatCount="indefinite"/>
+</rect>
+<text x="48" y="33" font-size="16" letter-spacing="1.6" fill="#231242"><tspan fill="#00a8c6">02</tspan> // BLOG</text>
+<text x="548" y="32" font-size="11.5" letter-spacing="1.1" text-anchor="end" fill="#7e60a8">[blog.zangai.family]</text>
+<path fill="#e044a7" d="M560 21h11v11h-2.5v-6.5l-7.5 7.5-1.8-1.8 7.5-7.5H560z"/>
+</svg>

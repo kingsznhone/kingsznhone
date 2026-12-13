@@ -1,0 +1,39 @@
+name: Refresh CRT Telemetry Matrix
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 16 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-crt-telemetry
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch public GitHub contributions and metrics
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/fetch_stats.py
+      - name: Render CRT Scanner Heatmap SVGs
+        run: python3 scripts/render_metrics.py
+      - name: Commit updated telemetry snapshots
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add scripts/stats.json assets/metrics-*.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: refresh CRT telemetry matrix"
+            git push
+          fi
