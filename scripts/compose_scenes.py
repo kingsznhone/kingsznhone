@@ -149,7 +149,7 @@ def safehouse_effects(mode: str) -> str:
                 + "</path>"
             )
     else:
-        # Vaporwave sunset: drifting sunlit after-rain dust motes & warm canyon shimmer
+        # Crisp cyan-blue daytime: drifting sunlit aqua motes & sky-glass glints
         outdoor.append(
             floating_motes(
                 rng,
@@ -157,14 +157,14 @@ def safehouse_effects(mode: str) -> str:
                     (185, 155), (345, 210), (540, 145), (790, 170),
                     (1015, 220), (1210, 165), (1385, 215), (860, 325), (1120, 300),
                 ],
-                "#fff3d1",
+                "#e6fcff",
                 7.2,
             )
         )
         for i, (sx, sy, sw) in enumerate([(520, 215, 68), (820, 240, 82), (1035, 265, 64), (1345, 230, 56)]):
             outdoor.append(
-                f'<rect x="{sx}" y="{sy}" width="{sw}" height="2.2" fill="#ffe7a8" opacity="0">'
-                + anim("opacity", "0;.42;0", 4.4 + i * 0.5, i * 0.9)
+                f'<rect x="{sx}" y="{sy}" width="{sw}" height="2.2" fill="#b8f4ff" opacity="0">'
+                + anim("opacity", "0;.45;0", 4.4 + i * 0.5, i * 0.9)
                 + anim_move("-8 0;10 0;-8 0", 5.6, i * 0.7)
                 + "</rect>"
             )

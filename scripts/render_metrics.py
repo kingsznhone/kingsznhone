@@ -46,29 +46,29 @@ THEMES = {
         "scan_op": "0.055",
     },
     "day": {
-        # Vaporwave retro cream/lavender hardware shell + deep twilight CRT glass
-        "chassis": "#e8d6fb",
-        "bezel": "#f6ecff",
-        "bezel_hi": "#ffffff",
-        "bezel_dk": "#bfa0e6",
-        "screw": "#9a74cc",
-        "screen": "#1d1138",
-        "screen_border": "#b182e3",
-        "grid_line": "#2c1b52",
-        "ink": "#251447",
-        "label": "#6f44a8",
-        "muted": "#8e6eb8",
-        "cyan": "#00a8c6",
-        "magenta": "#e03ea2",
-        "amber": "#f2843a",
-        "levels": ("#2c1b52", "#6734a3", "#b845c9", "#ff6ac1", "#5ef2ff"),
+        # Crisp Cyan-Blue / Ice-Teal daytime chassis + deep ocean-teal CRT glass
+        "chassis": "#d9eff8",
+        "bezel": "#f2fafe",
+        "bezel_hi": "#9fd3e8",
+        "bezel_dk": "#8cc6de",
+        "screw": "#5e9db8",
+        "screen": "#072030",
+        "screen_border": "#4fa8c9",
+        "grid_line": "#0e354d",
+        "ink": "#0d2538",
+        "label": "#2d6a8a",
+        "muted": "#5a8da8",
+        "cyan": "#00a8cc",
+        "magenta": "#0284c7",
+        "amber": "#0ea5a4",
+        "levels": ("#0f344a", "#146182", "#1a9bb8", "#29e3f5", "#a6fcff"),
         "beam_core": "#5ef2ff",
-        "beam_glow": "#ff6ac1",
-        "eq_low": "#8d49c9",
-        "eq_mid": "#ff6ac1",
-        "eq_hi": "#5ef2ff",
-        "scan_color": "#ff9ee3",
-        "scan_op": "0.06",
+        "beam_glow": "#00c8e8",
+        "eq_low": "#146182",
+        "eq_mid": "#1fb5d4",
+        "eq_hi": "#6ef5ff",
+        "scan_color": "#6ef5ff",
+        "scan_op": "0.05",
     },
 }
 
@@ -262,8 +262,8 @@ def render_heatmap_screen(
             )
 
     # Month/legend chrome inside the dark CRT glass
-    screen_ink = "#dffbff" if mode == "night" else "#f8e8ff"
-    screen_sub = "#69c7e8" if mode == "night" else "#d99dff"
+    screen_ink = "#dffbff" if mode == "night" else "#e8fbff"
+    screen_sub = "#69c7e8" if mode == "night" else "#7cdaf0"
     legend_x = sx + sw - 122
     legend_y = sy + sh - 13
     legend_cells = "".join(
@@ -332,7 +332,7 @@ def render_equalizer(
     out = [
         f'<rect x="{x - 8:g}" y="{y - 16:g}" width="{w + 16:g}" height="{h + 24:g}" rx="3" '
         f'fill="{t["screen"]}" stroke="{t["screen_border"]}" stroke-width="1.5"/>',
-        f'<text x="{x:g}" y="{y - 4:g}" font-size="9.5" letter-spacing="1.2" fill="{t["cyan"] if t["screen"] == "#050914" else "#d99dff"}">SIGNAL // 24W PULSE</text>',
+        f'<text x="{x:g}" y="{y - 4:g}" font-size="9.5" letter-spacing="1.2" fill="{t["cyan"] if t["screen"] == "#050914" else "#7cdaf0"}">SIGNAL // 24W PULSE</text>',
     ]
     for i, val in enumerate(bars):
         ratio = max(0.14, val / peak)

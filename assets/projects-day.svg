@@ -2,19 +2,19 @@
 <title>Projects</title>
 <defs>
   <pattern id="btn-scan-day" width="4" height="4" patternUnits="userSpaceOnUse">
-    <rect width="4" height="1" fill="#7b3bb8" opacity="0.035"/>
+    <rect width="4" height="1" fill="#0284c7" opacity="0.035"/>
   </pattern>
 </defs>
 <style>
   text { font-family: Consolas, "Cascadia Code", "Liberation Mono", Menlo, monospace; font-weight: 700; }
 </style>
-<rect width="216" height="74" fill="#f5ebff"/>
+<rect width="216" height="74" fill="#e9f6fc"/>
 <rect width="216" height="70" fill="url(#btn-scan-day)"/>
-<rect y="0" width="216" height="2" fill="#c6a6eb"/>
-<rect y="70" width="216" height="4" fill="#e044a7"/>
-<rect x="0" y="18" width="2" height="36" fill="#c6a6eb"/>
-<rect x="18" y="16" width="180" height="40" fill="#efe0ff" stroke="#c6a6eb" stroke-width="2"/>
-<rect x="18" y="16" width="6" height="40" fill="#00a8c6"/>
-<text x="42" y="43" font-size="21" letter-spacing="1.5" fill="#231242">PROJECTS</text>
-<path fill="#e044a7" d="M170 27h14v14h-3.5v-8l-10.5 10.5-2.5-2.5L178 30.5h-8z"/>
+<rect y="0" width="216" height="2" fill="#9dd4e8"/>
+<rect y="70" width="216" height="4" fill="#00a8cc"/>
+<rect x="0" y="18" width="2" height="36" fill="#9dd4e8"/>
+<rect x="18" y="16" width="180" height="40" fill="#f5fbff" stroke="#9dd4e8" stroke-width="2"/>
+<rect x="18" y="16" width="6" height="40" fill="#0284c7"/>
+<text x="42" y="43" font-size="21" letter-spacing="1.5" fill="#0d2538">PROJECTS</text>
+<path fill="#00a8cc" d="M170 27h14v14h-3.5v-8l-10.5 10.5-2.5-2.5L178 30.5h-8z"/>
 </svg>
