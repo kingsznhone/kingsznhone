@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="140" viewBox="0 0 800 140" role="img" xml:lang="en">
+<title>Heavy is the crown — CRT Terminal Plaque</title>
+<defs>
+  <pattern id="p2-scan" width="4" height="4" patternUnits="userSpaceOnUse">
+    <rect width="4" height="1" fill="#2df5ff" opacity="0.045"/>
+  </pattern>
+  <clipPath id="p2-clip">
+    <rect x="14" y="14" width="772" height="112" rx="3"/>
+  </clipPath>
+</defs>
+<style>
+  .mono { font-family: Consolas, "Cascadia Code", "Liberation Mono", Menlo, monospace; font-weight: 700; }
+  @keyframes p2blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+  .cur { animation: p2blink 0.95s steps(1, end) infinite; }
+  @media (prefers-reduced-motion: reduce) { .ambient, .cur { animation: none; display: none; } }
+</style>
+<!-- Outer chassis matching CRT metrics bar -->
+<rect width="800" height="140" fill="#070b18"/>
+<rect x="3" y="3" width="794" height="134" rx="4" fill="none" stroke="#1e325c" stroke-width="2"/>
+<rect x="0" y="0" width="800" height="3" fill="#2df5ff"/>
+<rect x="0" y="137" width="800" height="3" fill="#ff4fd8"/>
+<!-- Corner screws -->
+<rect x="8" y="8" width="6" height="6" fill="#34548a"/>
+<rect x="786" y="8" width="6" height="6" fill="#34548a"/>
+<rect x="8" y="126" width="6" height="6" fill="#34548a"/>
+<rect x="786" y="126" width="6" height="6" fill="#34548a"/>
+<!-- Recessed CRT screen -->
+<rect x="14" y="14" width="772" height="112" rx="3" fill="#050914" stroke="#1d3d68" stroke-width="1.8"/>
+<g clip-path="url(#p2-clip)">
+  <!-- Top HUD strip -->
+  <path stroke="#0f203d" stroke-width="1" d="M14 38H786"/>
+  <rect x="26" y="23" width="6" height="6" fill="#2df5ff">
+    <animate class="ambient" attributeName="opacity" values="1;1;0.2;1" dur="2.2s" repeatCount="indefinite"/>
+  </rect>
+  <text x="39" y="30" class="mono" font-size="10.5" letter-spacing="1.5" fill="#7acff0">ZNH@ARASAKA-OS // MOTD</text>
+  <text x="772" y="30" class="mono" font-size="10.5" letter-spacing="1.2" text-anchor="end" fill="#5c84ad">SEC-09 <tspan fill="#2df5ff">[LOCKED]</tspan></text>
+  <!-- Exact 64x64 square crown box + flush outer magenta rail -->
+  <rect x="32" y="50" width="4" height="64" fill="#ff4fd8"/>
+  <rect x="36" y="50" width="64" height="64" fill="#0a1326" stroke="#1b3a63" stroke-width="1.4"/>
+  <path fill="#2df5ff" d="M66.4 64.4h3.2v3.2h-3.2zM50.4 67.6h3.2v3.2h-3.2zM63.2 67.6h9.6v3.2h-9.6zM82.4 67.6h3.2v3.2h-3.2zM47.2 70.8h9.6v3.2h-9.6zM63.2 70.8h3.2v3.2h-3.2zM69.6 70.8h3.2v3.2h-3.2zM79.2 70.8h9.6v3.2h-9.6zM50.4 74h3.2v3.2h-3.2zM63.2 74h9.6v3.2h-9.6zM82.4 74h3.2v3.2h-3.2zM50.4 77.2h6.4v3.2h-6.4zM63.2 77.2h9.6v3.2h-9.6zM79.2 77.2h6.4v3.2h-6.4zM50.4 80.4h9.6v3.2h-9.6zM63.2 80.4h9.6v3.2h-9.6zM76 80.4h9.6v3.2h-9.6zM50.4 83.6h35.2v3.2h-35.2zM50.4 86.8h6.4v3.2h-6.4zM60 86.8h6.4v3.2h-6.4zM69.6 86.8h6.4v3.2h-6.4zM79.2 86.8h6.4v3.2h-6.4zM50.4 90h35.2v3.2h-35.2zM50.4 96.4h35.2v3.2h-35.2z"/><path fill="#ffffff" d="M66.4 70.8h3.2v3.2h-3.2z"/><path fill="#126d8a" d="M50.4 93.2h35.2v3.2h-35.2z"/><path fill="#ff4fd8" d="M56.8 86.8h3.2v3.2h-3.2zM76 86.8h3.2v3.2h-3.2z"/><path fill="#ffb347" d="M66.4 86.8h3.2v3.2h-3.2z"/>
+  <!-- Subtle asynchronous jewel glints on the pixel crown (no repeating scan beam) -->
+  <g class="ambient">
+    <rect x="66.4" y="70.8" width="3.2" height="3.2" fill="#ffffff" opacity="0">
+      <animate attributeName="opacity" values="0;0;0.95;0;0" keyTimes="0;0.42;0.48;0.56;1" dur="4.2s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="56.8" y="86.8" width="3.2" height="3.2" fill="#ffd4f8" opacity="0">
+      <animate attributeName="opacity" values="0;0;0.9;0;0" keyTimes="0;0.18;0.24;0.34;1" dur="3.6s" begin="-1.1s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="66.4" y="86.8" width="3.2" height="3.2" fill="#fff4c4" opacity="0">
+      <animate attributeName="opacity" values="0;0;0.95;0;0" keyTimes="0;0.60;0.66;0.76;1" dur="4.8s" begin="-0.4s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="76.0" y="86.8" width="3.2" height="3.2" fill="#ffd4f8" opacity="0">
+      <animate attributeName="opacity" values="0;0;0.9;0;0" keyTimes="0;0.32;0.38;0.48;1" dur="3.9s" begin="-2.3s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <!-- Chromatic glitch ghost + main terminal quote -->
+  <g class="ambient" opacity="0">
+    <text x="128" y="92" class="mono" font-size="30" letter-spacing="1.4" fill="#ff4fd8">&gt; “Heavy is the crown”</text>
+    <animate attributeName="opacity" values="0;0;0.45;0;0" keyTimes="0;0.84;0.86;0.89;1" dur="5.6s" repeatCount="indefinite"/>
+  </g>
+  <text x="126" y="91" class="mono" font-size="30" letter-spacing="1.4" fill="#ebfbff"><tspan fill="#2df5ff">&gt; </tspan>“Heavy is the crown”</text>
+  <rect x="542" y="69" width="13" height="25" fill="#2df5ff" class="cur"/>
+  <text x="772" y="116" class="mono" font-size="10" letter-spacing="1.2" text-anchor="end" fill="#4f749c">TTY0 // RAIN: <tspan fill="#2df5ff">ON</tspan> // 60Hz</text>
+  <rect x="14" y="14" width="772" height="112" fill="url(#p2-scan)"/>
+</g>
+</svg>

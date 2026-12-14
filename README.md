@@ -9,8 +9,7 @@
 
 An Internet Fundamentalists. Full Stack Developer interested in multiple directions. 
 
-[![Readme Quotes](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=moonlight&quote=Heavy%20is%20the%20crown&border=true&author=.
-)](https://github.com/piyushsuthar/github-readme-quotes)
+<img width="760" src="./assets/motto-plaque.svg" alt="Heavy is the crown">
 
 
 [![][github-visitor-shield]][github-visitor-link]
