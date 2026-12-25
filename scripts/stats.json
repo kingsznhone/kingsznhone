@@ -1,9 +1,9 @@
 {
-  "as_of": "2026-12-24",
-  "contributions": 1375,
-  "current_streak": 4,
+  "as_of": "2026-12-25",
+  "contributions": 1377,
+  "current_streak": 5,
   "longest_streak": 13,
-  "active_days": 130,
+  "active_days": 131,
   "weekly_intensity": [
     0,
     0,
@@ -57,7 +57,7 @@
     3,
     17,
     9,
-    4
+    5
   ],
   "calendar": [
     {
@@ -1534,6 +1534,10 @@
     },
     {
       "date": "2026-12-24",
+      "level": 1
+    },
+    {
+      "date": "2026-12-25",
       "level": 1
     }
   ],
