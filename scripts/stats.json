@@ -1,11 +1,10 @@
 {
-  "as_of": "2026-12-26",
-  "contributions": 1383,
-  "current_streak": 6,
+  "as_of": "2026-12-27",
+  "contributions": 1385,
+  "current_streak": 7,
   "longest_streak": 13,
-  "active_days": 132,
+  "active_days": 133,
   "weekly_intensity": [
-    0,
     0,
     2,
     0,
@@ -57,37 +56,10 @@
     3,
     17,
     9,
-    6
+    6,
+    1
   ],
   "calendar": [
-    {
-      "date": "2025-12-21",
-      "level": 0
-    },
-    {
-      "date": "2025-12-22",
-      "level": 0
-    },
-    {
-      "date": "2025-12-23",
-      "level": 0
-    },
-    {
-      "date": "2025-12-24",
-      "level": 0
-    },
-    {
-      "date": "2025-12-25",
-      "level": 0
-    },
-    {
-      "date": "2025-12-26",
-      "level": 0
-    },
-    {
-      "date": "2025-12-27",
-      "level": 0
-    },
     {
       "date": "2025-12-28",
       "level": 0
@@ -1542,6 +1514,10 @@
     },
     {
       "date": "2026-12-26",
+      "level": 1
+    },
+    {
+      "date": "2026-12-27",
       "level": 1
     }
   ],
